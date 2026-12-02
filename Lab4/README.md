@@ -184,12 +184,14 @@ A publish sends `{"sender":"teacher","body":"Lab 3 grades are online"}` and gets
 One line per request and per delivery: time, client, what, topic, message id, result. On the screen and in `broker.log`:
 
 ```
-20:55:17.284 | [::1]:54873           | GET /topics/news/stream      | news       | -     | 200 OK, subscribed
-20:55:17.558 | [::1]:54875           | POST /topics/news/messages   | news       | #1    | 202 Accepted (token of teacher)
-20:55:17.560 | [::1]:54873           | deliver                      | news       | #1    | ok
-20:55:18.403 | 192.168.1.7:51234     | POST /topics/grades/messages | grades     | -     | 403 Forbidden: ana may not publish to grades
-20:55:20.497 | [::1]:54873           | deliver                      | news       | #302  | failed: subscriber gone, forgotten
+20:59:16.334 | [::1]:51719           | GET /topics/news/stream      | news       | -     | 200 OK, subscribed
+20:59:16.622 | [::1]:51721           | POST /topics/news/messages   | news       | #1    | 202 Accepted (token of ana)
+20:59:16.625 | [::1]:51719           | deliver                      | news       | #1    | ok
+20:59:19.121 | [::1]:52132           | POST /topics/grades/messages | grades     | -     | 403 Forbidden: ana may not publish to grades
+20:59:19.782 | [::1]:51720           | deliver                      | news       | #302  | failed: subscriber gone, forgotten
 ```
+
+`[::1]` is localhost in IPv6; a client on the other laptop shows up with its Wi-Fi IP.
 
 ## Limits
 
