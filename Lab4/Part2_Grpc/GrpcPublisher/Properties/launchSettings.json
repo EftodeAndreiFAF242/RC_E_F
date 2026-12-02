@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "teacher -> grades": {
+      "commandName": "Project",
+      "commandLineArgs": "http://localhost:50051 grades teacher",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "ana -> news": {
+      "commandName": "Project",
+      "commandLineArgs": "http://localhost:50051 news ana",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}

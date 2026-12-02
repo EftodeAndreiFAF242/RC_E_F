@@ -20,3 +20,8 @@ Lab*/data/parts/
 
 # Word creates ~$*.docx lock files while a document is open
 ~$*
+
+# Lab 4: what the brokers make when they run. tokens.json holds secrets (Lecture 8: tokens never go into git).
+Lab4/**/data/
+Lab4/**/broker.log
+Lab4/**/tokens.json

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "GrpcBroker 50051": {
+      "commandName": "Project",
+      "commandLineArgs": "50051",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}

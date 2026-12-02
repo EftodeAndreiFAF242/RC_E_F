@@ -1,4 +1,17 @@
 <Solution>
   <Project Path="Lab1/Lab1.csproj" />
   <Project Path="Lab2/Lab2.csproj" />
+  <Folder Name="/Lab4/">
+    <Project Path="Lab4/BrokerCore/BrokerCore.csproj" />
+  </Folder>
+  <Folder Name="/Lab4/Part1_Http/">
+    <Project Path="Lab4/Part1_Http/HttpBroker/HttpBroker.csproj" />
+    <Project Path="Lab4/Part1_Http/HttpPublisher/HttpPublisher.csproj" />
+    <Project Path="Lab4/Part1_Http/HttpSubscriber/HttpSubscriber.csproj" />
+  </Folder>
+  <Folder Name="/Lab4/Part2_Grpc/">
+    <Project Path="Lab4/Part2_Grpc/GrpcBroker/GrpcBroker.csproj" />
+    <Project Path="Lab4/Part2_Grpc/GrpcPublisher/GrpcPublisher.csproj" />
+    <Project Path="Lab4/Part2_Grpc/GrpcSubscriber/GrpcSubscriber.csproj" />
+  </Folder>
 </Solution>

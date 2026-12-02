@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "grades": {
+      "commandName": "Project",
+      "commandLineArgs": "http://localhost:50051 grades",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "news": {
+      "commandName": "Project",
+      "commandLineArgs": "http://localhost:50051 news",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "list topics": {
+      "commandName": "Project",
+      "commandLineArgs": "http://localhost:50051",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
